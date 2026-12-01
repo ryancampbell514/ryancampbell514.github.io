@@ -1,0 +1,180 @@
+\documentclass[11pt]{scrartcl}
+\usepackage{lmodern}
+\usepackage{amssymb,amsmath}
+\usepackage[ddmmyyyy]{datetime}
+\renewcommand{\dateseparator}{--}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{enumitem}
+\usepackage{xcolor}
+%\definecolor{cvlinkcolor}{RGB}{6,125,233}
+\usepackage{hyperref}
+\hypersetup{
+    pdfborder={0 0 0},
+    breaklinks=true,
+    colorlinks=true,
+    linkcolor=black,
+    citecolor=black,
+    urlcolor=black
+}
+\usepackage[margin=1in]{geometry}
+\usepackage{parskip}
+\usepackage{tabularx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{fancyhdr}
+\renewcommand{\headrulewidth}{0pt}
+\fancyhf{}
+\rhead{\small{Derni\`{e}re mise-\`{a}-jour: \today}}
+\pagestyle{fancy}
+
+% Custom commands for consistent formatting
+\newcommand{\cvsection}[1]{\subsection*{#1}}
+\newcommand{\cventry}[3]{\begin{tabularx}{\linewidth}{@{}p{0.15\linewidth}@{\hspace{0.5em}}X@{}}
+    #1 & #2 \hfill #3
+\end{tabularx}}
+
+\setlength{\emergencystretch}{3em}
+\setcounter{secnumdepth}{0}
+
+\begin{document}
+
+{\LARGE \textbf{Ryan Campbell}\hfill} \hrule height 1pt \vspace{1em}  
+\begin{tabularx}{\linewidth}{@{}Xr@{}}     
+    Laboratoire J.A. Dieudonné & Site web : \url{www.ryanstats.com}\\     
+    Université Côte d'Azur & Courriel : \url{ryan.campbell@univ-cotedazur.fr} \\     
+    Parc Valrose, 28 Avenue Valrose & \\     
+    06000 Nice, France &  
+\end{tabularx} \vspace{1em}  
+
+\cvsection{Thèmes de recherche} 
+Théorie des valeurs extrêmes multivariée et spatio-temporelle, modélisation de la dépendance, applications aux données réelles.  
+
+\cvsection{Parcours professionnel} 
+\begin{itemize}[leftmargin=*,nosep]     
+    \item \textbf{2025--2028} Chercheur postdoctoral, Université Côte d'Azur, Nice, France     
+    \item \textbf{2020--2021} Stagiaire en science des données, Desjardins Groupe d'assurances générales, Lévis, Québec 
+\end{itemize}  
+
+\cvsection{Formation} 
+\begin{itemize}[leftmargin=*,nosep]     
+    \item \textbf{2021--2025} Doctorat en statistique, Lancaster University \\     
+    Thèse : {A geometric interpretation of multivariate extreme value analysis} \\     
+    Directrice de thèse : Jennifer L. Wadsworth      
+    \item \textbf{2019--2020} Maîtrise ès sciences (M.Sc.) en mathématiques et statistique, Université McGill \\     
+    Mémoire : {Deterministic Gaussian averaged neural networks} \\     
+    Directeur de recherche : Adam Oberman      
+    \item \textbf{2015--2018} Baccalauréat ès sciences (B.Sc.) en mathématiques, Université McGill \\     
+    Projet : {Semiparametric modelling of max-stable processes using Kendall's tau} \\     
+    Directrice de recherche : Johanna Nešlehová 
+\end{itemize}  
+
+\cvsection{Publications}  
+
+\subsubsection*{Soumises pour évaluation par les pairs} 
+\begin{enumerate}[leftmargin=*,nosep]     
+    \item \textbf{R. Campbell}, E. Di Bernardino, and T. Opitz. Analysis of spatial extreme events via excursion set geometry. \emph{Soumis à Biometrika}, 2026+.     
+    \item \textbf{R. Campbell} and J. L. Wadsworth. The geometry of standardized multivariate generalized Pareto random vectors. \emph{Soumis au Journal of Multivariate Analysis}, 2026+. 
+\end{enumerate}  
+
+\subsubsection*{Publiées / À paraître} 
+\begin{enumerate}[leftmargin=*,nosep]     
+    \item \textbf{R. Campbell} and J. L. Wadsworth. Piecewise-linear modeling of multivariate geometric extremes. \emph{Electronic Journal of Statistics}, (20)2: 5036-5062, 2026.     
+    \item \textbf{R. Campbell}, K. Grolmusova, L. Kakampakou, and J. Lee. Analysing Extreme Rainfall via a Geometric Framework, \emph{Extremes, À paraître}, 2026.     
+    \item L.M. André, \textbf{R. Campbell}, E. D'Arcy, A. Farrell, D. Healy, L. Kakampakou, C. Murphy, C.J.R. Murphy-Barltrop, M. Speers. Extreme value methods for estimating rare events in Utopia. \emph{Extremes}, 1--23, 2024.     
+    \item J. L. Wadsworth and \textbf{R. Campbell}. Statistical inference for multivariate extremes via a geometric approach. \emph{Journal of the Royal Statistical Society Series B: Statistical Methodology}, (86)5: 1243--1265, 2024. 
+\end{enumerate}  
+
+\subsubsection*{Prépublications} 
+\begin{enumerate}[leftmargin=*,nosep]     
+    \item I. Papastathopoulos, L. de Monte, \textbf{R. Campbell}, H. Rue. Statistical inference for radially-stable generalized Pareto distributions and return level-sets in geometric extremes. \emph{arXiv:2310.06130}, 2023.     
+    \item \textbf{R. Campbell}, C. Finlay, and A. M. Oberman. Adversarial Boot Camp: label free certified robustness in one epoch. \emph{arXiv:2010.02508}, 2020.     
+    \item \textbf{R. Campbell}, C. Finlay, and A. M. Oberman. Deterministic Gaussian averaged neural networks. \emph{arXiv:2006.06061}, 2020. 
+\end{enumerate}  
+
+\cvsection{Sélection de présentations} 
+\begin{itemize}[leftmargin=*,nosep]     
+    \item \textbf{Juin 2026} Extreme events in agriculture and forestry: Challenges, methods, applications \\     
+    Titre : Analysis of extreme spatial dependence using excursion set geometry \\     
+    Lieu : Avignon Université, Avignon, France      
+    \item \textbf{Juin 2026} $57^{\text{es}}$ Journées de Statistique de la Société Française de Statistique \\     
+    Titre : Analysis of extreme spatial dependence using excursion set geometry \\     
+    Lieu : Université Clermont Auvergne, Clermont-Ferrand, France      
+    \item \textbf{Juin 2025} $14^{\text{th}}$ International Conference on Extreme Value Analysis \\     
+    Titre : Geometric spatio-temporal extremes \textit{(avec Kristina Grolmusova, Lydia Kakampakou et Jeongjin Lee)} \\     
+    Lieu : University of North Carolina, Chapel Hill, NC, États-Unis      
+    \item \textbf{Juin 2025} $14^{\text{th}}$ International Conference on Extreme Value Analysis \\     
+    Titre : Piecewise-linear modeling of multivariate geometric extremes \\     
+    Lieu : University of North Carolina, Chapel Hill, NC, États-Unis      
+    \item \textbf{Nov. 2024} Divers séminaires de statistique en France et en Suisse \\     
+    Titre : A geometric approach to multivariate extremal inference \\     
+    Lieux : Inria Grenoble, Université de Genève, École Polytechnique Fédérale de Lausanne, Université Claude Bernard Lyon 1, INRAE Avignon      
+    \item \textbf{Sept. 2024} Séminaire de statistique de l'UQÀM \\     
+    Titre : New developments for a geometric approach to multivariate extremal inference \\     
+    Lieu : UQÀM, Montréal, QC, Canada      
+    \item \textbf{Oct. 2023} Séminaire de statistique de HEC \\     
+    Titre : Statistical inference for multivariate extremes via a geometric approach \\     
+    Lieu : HEC Montréal, Montréal, QC, Canada      
+    \item \textbf{Sept. 2023} STOR-i Extremes Workshop (STEW) \\     
+    Titre : Modelling extremal dependence of a 3-dimensional oceanographic dataset via a semi-parametric geometric approach \\     
+    Lieu : Lancaster University, Lancaster, Royaume-Uni      
+    \item \textbf{Juin 2023} $13^{\text{th}}$ International Conference on Extreme Value Analysis \\     
+    Titre : A geometric approach for modelling negative asymptotic dependence \\     
+    Lieu : Université Bocconi, Milan, Italie 
+\end{itemize}  
+
+\cvsection{Activités d'enseignement (Chargé de TD / Auxiliaire d'enseignement)}  
+
+\subsubsection*{Universit\'{e} C\^{o}te d'Azur} 
+\begin{itemize}[leftmargin=*,nosep]     
+    \item Automne 2026 : SPUM100 Introduction à l'analyse 
+\end{itemize}  
+
+\subsubsection*{Lancaster University} 
+\begin{itemize}[leftmargin=*,nosep]     
+    \item Hiver 2024 : MATH333 Statistical Models     
+    \item Hiver 2024 : MATH113 Convergence and Continuity     
+    \item Hiver 2023 : MATH140 Statistics     
+    \item Hiver 2022 : MATH456/556 Extreme Value Theory     
+    \item Hiver 2022 : MATH235 Statistics II     
+    \item Automne 2021 : MATH330 Likelihood Inference 
+\end{itemize}  
+
+\subsubsection*{Université McGill} 
+\begin{itemize}[leftmargin=*,nosep]     
+    \item Automne 2020 : MATH208 Intro. to Statistical Computing     
+    \item Automne 2019 : MATH597 Topics in Applied Mathematics: Mathematics of Machine Learning     
+    \item Automne 2019 : MATH223 Linear Algebra 
+\end{itemize}  
+
+\cvsection{Bourses, prix et financements} 
+\begin{itemize}[leftmargin=*,nosep]     
+    \item 2023--2025 : Bourse d'études supérieures du Canada au niveau du doctorat du CRSNG (63\,000\,\$ CA)     
+    \item 2023--2025 : Bourse de doctorat en recherche du FRQNT (25\,334\,\$ CA)     
+    \item 2021--2025 : Bourse doctorale EPSRC en sciences mathématiques (62\,436\,£ minimum)     
+    \item 2025 : Bourse de voyage pour jeunes chercheurs de la London Mathematical Society (500\,£)     
+    \item 2025 : Subvention de l'Institute of Mathematics (600\,£)     
+    \item 2025 : Bourse de voyage du Graduate College \& Doctoral Academy, Lancaster University (200\,£)     
+    \item 2023 : Prix Nick Smith, Lancaster University (500\,£)     
+    \item 2020 : Bourse de stage Mitacs chez Desjardins (13\,000\,\$ CA)     
+    \item 2019--2020 : Financement de maîtrise (20\,500\,\$ CA)     
+    \item 2019--2020 : Prix d'excellence aux études supérieures de l'Université McGill (3\,400\,\$ CA)     
+    \item 2018 : Bourse de recherche de 1\textsuperscript{er} cycle (BRPC) (6\,500\,\$ CA) 
+\end{itemize}  
+
+\cvsection{Langues et compétences} 
+\begin{itemize}[leftmargin=*,nosep]     
+    \item Bilingue anglais et français     
+    \item Maîtrise de R, Python (dont PyTorch), Matlab, \LaTeX, Java, HTML, Linux 
+\end{itemize}  
+
+\cvsection{Autres activités} 
+\begin{itemize}[leftmargin=*,nosep]     
+    \item \textbf{Trésorier}, Bowland Ultra, Lancaster, Royaume-Uni (2023--2025)     
+    \item \textbf{Trésorier}, Lancaster University Folk Society (années universitaires 2023--2025)     
+    \item \textbf{Organisateur}, STOR-i Extremes Workshop (20--22 septembre 2023, Lancaster University)     
+    \item \textbf{Vice-président aux finances}, Association des étudiants diplômés en mathématiques et statistique (GSAMS), Université McGill (année universitaire 2019--2020)     
+    \item \textbf{Bénévole}, Congrès annuel 2018 de la Société statistique du Canada (3--6 juin 2018, Université McGill) 
+\end{itemize}
+
+\end{document}

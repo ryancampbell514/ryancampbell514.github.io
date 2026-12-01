@@ -14,6 +14,8 @@ description: Ryan Campbell's research
 
 **Updates:**
 
++ **November 2026:** Submitted the manuscript "Analysis of spatial extreme events via excursion set geometry" for peer-review. Link to preprint [here](https://arxiv.org/abs/2611.39846){:target="_blank"}.
++ **November 2026:** Submitted the manuscript "The geometry of standardized multivariate generalized Pareto random vectors" for peer-review. Preprint forthcoming.
 + **December 2025:** Contributed to a manuscript outlining one of the Lancaster University team's methodology for the [2025 EVA Data Challenge](https://eva2025.unc.edu/data-challenge/){:target="_blank"}. Link to preprint [here](https://arxiv.org/abs/2603.18149){:target="_blank"}. **September 2026 update:** Accepted to Extremes.
 + **October 2025:** Began a postdoc at [Laboratoire Jean Alexandre Dieudonné](https://math.univ-cotedazur.fr/){:target="_blank"}, [Université Côte d'Azur](https://univ-cotedazur.fr/){:target="_blank"}.
 + **September 2025:** Successfully defended my PhD thesis, "A Geometric Interpretation of Multivariate Extreme Value Analysis". PDF copy available [here](https://eprints.lancs.ac.uk/id/eprint/233277/){:target="_blank"}.
